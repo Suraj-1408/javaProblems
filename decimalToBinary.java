@@ -19,7 +19,7 @@ public class decimalToBinary{
 
         
         //problem 2: given a binary number , find its compliment and return it into decimal
-        //currently the binary value is in string
+        //currently the binary value is in string 
         //therefore converting it into array.
         int[] binaryArr = new int[binary.length()];     //creating an array of same length
 
